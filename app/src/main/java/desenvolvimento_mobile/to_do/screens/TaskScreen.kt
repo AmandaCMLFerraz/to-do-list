@@ -63,7 +63,7 @@ fun TaskScreen(
                     Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(end = 30.dp)
+                            .padding(end = 10.dp)
                     ) {
                         IconButton(
                             onClick = { navController.navigate("main") },

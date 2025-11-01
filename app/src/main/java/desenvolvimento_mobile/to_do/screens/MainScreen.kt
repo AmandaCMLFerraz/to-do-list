@@ -42,7 +42,7 @@ fun MainScreen(viewModel: TaskViewModel, navController: NavController) {
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(end = 30.dp),
+                            .padding(end = 10.dp),
                         horizontalArrangement = Arrangement.Center,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
